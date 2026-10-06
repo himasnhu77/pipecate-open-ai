@@ -1,0 +1,12 @@
+# --- shared ---
+python-dotenv
+httpx
+neo4j
+openai
+# --- LiveKit ---
+livekit-agents[silero,turn-detector,deepgram,elevenlabs,openai]~=1.2
+# --- Pipecat (pin the exact version you install; VAD/turn params move between releases) ---
+pipecat-ai[silero,deepgram,elevenlabs,openai,websocket,local-smart-turn]
+fastapi
+uvicorn[standard]
+twilio

@@ -1,0 +1,13 @@
+# shared
+python-dotenv
+httpx
+neo4j
+openai
+
+# Pipecat + telephony transport
+# 1.12+ removed OpenAILLMContext and moved VAD off TransportParams.
+pipecat-ai[silero,deepgram,elevenlabs,openai,websocket,local-smart-turn]>=1.12.0
+fastapi
+python-multipart
+uvicorn[standard]
+twilio
